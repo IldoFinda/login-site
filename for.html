@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Fo.css".css>
+    <title>Document</title>
+</head>
+<body>
+    <form action="">
+        <label for="">Tabela do seu acesso da Conta </label>
+    <table>
+          <table>
+     <tr>
+                        <th>Número</th>
+                        <th>Email</th>
+                        
+                      </tr>                     
+               
+                    
+       <tr>             
+   
+     <p><strong><td>Número:</strong> <span id="numero"></span></p></td>
+    <p><strong><td>Email:</strong> <span id="email"></span></p></td>
+             
+    <br>
+   
+          </tr>
+    </table>
+
+     <script>
+        document.getElementById("numero").innerHTML= localStorage.getItem("numero");
+        document.getElementById("email").innerHTML= localStorage.getItem("email");
+    </script>
+    <br>
+    <br>
+    <button type="button" onclick="btnvoltar(); return false">AVANÇAR</button>
+
+
+     </form>
+     <script src="jslo.js"></script>
+
+</body>
+</html>
